@@ -1,8 +1,9 @@
+
 backports.tarfile==1.2.0
 filetype==1.2.0
-lap==0.5.12
-pillow-avif-plugin==1.5.2
-pillow-heif==1.0.0
+lap==0.5.13
+pillow-avif-plugin==1.6.0
+pillow-heif==1.8.1
 python-dotenv==1.1.1
 pytubefix==9.2.2
 requests-toolbelt==1.0.0
